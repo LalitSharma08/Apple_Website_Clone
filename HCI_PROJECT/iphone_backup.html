@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone - Apple Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="mac.html">Mac</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>iPhone Collection</h1>
+            <p>The most advanced smartphones in the world</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <h2>Filter iPhones</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All iPhones</button>
+            <button class="filter-btn" data-filter="pro">Pro Models</button>
+            <button class="filter-btn" data-filter="standard">Standard</button>
+            <button class="filter-btn" data-filter="mini">Mini</button>
+        </div>
+        <div style="margin-top: 1rem;">
+            <input type="text" class="search-input" placeholder="Search iPhones..." style="padding: 10px; border: 2px solid #e0e0e0; border-radius: 20px; width: 300px;">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="card" data-category="pro">
+            <img src="https://picsum.photos/300/200?random=3" alt="iPhone 15 Pro">
+            <div class="card-content">
+                <h3>iPhone 15 Pro</h3>
+                <p>The ultimate iPhone with titanium design and A17 Pro chip</p>
+                <div class="price">$999</div>
+                <button onclick="buy('iPhone 15 Pro')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="pro">
+            <img src="https://picsum.photos/300/200?random=4" alt="iPhone 15 Pro Max">
+            <div class="card-content">
+                <h3>iPhone 15 Pro Max</h3>
+                <p>The biggest and most powerful iPhone with advanced camera system</p>
+                <div class="price">$1199</div>
+                <button onclick="buy('iPhone 15 Pro Max')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="standard">
+            <img src="https://picsum.photos/300/200?random=5" alt="iPhone 15">
+            <div class="card-content">
+                <h3>iPhone 15</h3>
+                <p>Amazing features with Dynamic Island and powerful camera</p>
+                <div class="price">$799</div>
+                <button onclick="buy('iPhone 15')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="standard">
+            <img src="https://picsum.photos/300/200?random=6" alt="iPhone 15 Plus">
+            <div class="card-content">
+                <h3>iPhone 15 Plus</h3>
+                <p>Large display with all-day battery life</p>
+                <div class="price">$899</div>
+                <button onclick="buy('iPhone 15 Plus')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="standard">
+            <img src="https://picsum.photos/300/200?random=7" alt="iPhone 14">
+            <div class="card-content">
+                <h3>iPhone 14</h3>
+                <p>Great value with advanced features and stunning design</p>
+                <div class="price">$699</div>
+                <button onclick="buy('iPhone 14')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="mini">
+            <img src="https://picsum.photos/300/200?random=8" alt="iPhone 13 mini">
+            <div class="card-content">
+                <h3>iPhone 13 mini</h3>
+                <p>Compact size with powerful performance</p>
+                <div class="price">$599</div>
+                <button onclick="buy('iPhone 13 mini')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="standard">
+            <img src="https://picsum.photos/300/200?random=9" alt="iPhone 13">
+            <div class="card-content">
+                <h3>iPhone 13</h3>
+                <p>Affordable excellence with advanced camera system</p>
+                <div class="price">$599</div>
+                <button onclick="buy('iPhone 13')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="pro">
+            <img src="https://picsum.photos/300/200?random=10" alt="iPhone 14 Pro">
+            <div class="card-content">
+                <h3>iPhone 14 Pro</h3>
+                <h4 style="color: #ff4757; margin-bottom: 0.5rem;">Best Seller</h4>
+                <p>Pro features with Dynamic Island and 48MP camera</p>
+                <div class="price">$999</div>
+                <button onclick="buy('iPhone 14 Pro')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>iPhone Features</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📷</div>
+                <h3>Pro Camera System</h3>
+                <p>Capture stunning photos and videos with advanced camera technology</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>A17 Pro Chip</h3>
+                <p>Blazing fast performance for gaming and professional apps</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔋</div>
+                <h3>All-Day Battery</h3>
+                <p>Power through your day with intelligent battery management</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>Ceramic Shield</h3>
+                <p>Tougher than any smartphone glass with drop protection</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="mac.html">Mac</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2026 Apple Demo Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="closeCart()">×</button>
+        </div>
+        <div class="cart-items">
+            <p>Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span>$0</span>
+        </div>
+    </div>
+</body>
+</html>

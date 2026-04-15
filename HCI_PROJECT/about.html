@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Apple Store - Learn about our mission, values, and commitment to innovation, quality, and customer satisfaction.">
+    <meta name="keywords" content="Apple, about, mission, values, innovation, quality, customer service">
+    <meta name="author" content="Apple Store Demo">
+    <meta property="og:title" content="About - Apple Store">
+    <meta property="og:description" content="Learn about our mission, values, and commitment to innovation">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://example.com/about-og-image.jpg">
+    <title>About - Apple Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html">Watch</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html" aria-current="page">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <button class="cart-icon" onclick="toggleCart()" aria-label="Shopping cart">
+                🛒 <span class="cart-count" aria-label="Items in cart">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <h1>About Apple Store</h1>
+            <p>Bringing innovation to your fingertips since 1976</p>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="features" aria-labelledby="mission-heading">
+        <h2 id="mission-heading">Our Mission</h2>
+        <div class="feature-grid">
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Lightbulb icon representing innovation">💡</div>
+                <h3>Innovation First</h3>
+                <p>We push the boundaries of technology to create products that enrich people's lives and transform industries.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Quality icon representing excellence">⭐</div>
+                <h3>Uncompromising Quality</h3>
+                <p>Every product we create undergoes rigorous testing to ensure it meets our highest standards of excellence.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Users icon representing customer focus">👥</div>
+                <h3>Customer Centric</h3>
+                <p>We design with the user in mind, creating intuitive experiences that delight and inspire.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Earth icon representing sustainability">🌍</div>
+                <h3>Sustainable Future</h3>
+                <p>Committed to environmental responsibility and creating products that are better for the planet.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="contact">
+        <div class="story-container">
+            <div class="story-content">
+                <h2>Our Story</h2>
+                <p>From a garage in Cupertino to a global technology leader, Apple's journey has been defined by innovation, creativity, and a relentless pursuit of excellence.</p>
+                
+                <h3>1976 - The Beginning</h3>
+                <p>Steve Jobs and Steve Wozniak founded Apple with the vision of making computers accessible to everyone.</p>
+                
+                <h3>1984 - Macintosh Revolution</h3>
+                <p>The Macintosh introduced the graphical user interface to the masses, changing computing forever.</p>
+                
+                <h3>2001 - Digital Hub Strategy</h3>
+                <p>iPod and iTunes transformed how we listen to and manage music, creating the digital music ecosystem.</p>
+                
+                <h3>2007 - iPhone Revolution</h3>
+                <p>The iPhone redefined mobile computing, putting the power of a computer in everyone's pocket.</p>
+                
+                <h3>2010 - iPad Era</h3>
+                <p>iPad created a new category of devices, bridging the gap between smartphones and laptops.</p>
+                
+                <h3>Today - Ecosystem Excellence</h3>
+                <p>Our ecosystem of devices, services, and software works seamlessly together to create magical experiences.</p>
+            </div>
+            
+            <div class="stats-container">
+                <h3>By the Numbers</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">1B+</div>
+                        <div class="stat-label">Active Devices</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">175</div>
+                        <div class="stat-label">Countries</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500M+</div>
+                        <div class="stat-label">Subscribers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Years of Innovation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="features" aria-labelledby="values-heading">
+        <h2 id="values-heading">Our Values</h2>
+        <div class="values-grid">
+            <article class="value-card">
+                <h3>Accessibility</h3>
+                <p>We believe technology should be accessible to everyone, regardless of ability or circumstance.</p>
+            </article>
+            <article class="value-card">
+                <h3>Privacy</h3>
+                <p>Privacy is a fundamental human right. We design our products to protect your information.</p>
+            </article>
+            <article class="value-card">
+                <h3>Education</h3>
+                <p>We're committed to empowering educators and students with tools that transform learning.</p>
+            </article>
+            <article class="value-card">
+                <h3>Environment</h3>
+                <p>We're working toward a carbon-neutral future and using sustainable materials.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="contact">
+        <div class="team-container">
+            <h2>Leadership Team</h2>
+            <div class="team-grid">
+                <article class="team-member">
+                    <div class="team-avatar">👨‍💼</div>
+                    <h3>Tim Cook</h3>
+                    <p>CEO</p>
+                    <p>Leading Apple into the future with vision and integrity</p>
+                </article>
+                <article class="team-member">
+                    <div class="team-avatar">👩‍💼</div>
+                    <h3>Sarah Johnson</h3>
+                    <p>VP of Design</p>
+                    <p>Creating beautiful products that inspire and delight</p>
+                </article>
+                <article class="team-member">
+                    <div class="team-avatar">👨‍💻</div>
+                    <h3>Michael Chen</h3>
+                    <p>VP of Engineering</p>
+                    <p>Pushing the boundaries of what's possible with technology</p>
+                </article>
+                <article class="team-member">
+                    <div class="team-avatar">👩‍💼</div>
+                    <h3>Emily Rodriguez</h3>
+                    <p>VP of Marketing</p>
+                    <p>Telling our story and connecting with customers worldwide</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="features">
+        <div class="cta-container">
+            <h2>Join Our Journey</h2>
+            <p>Be part of the innovation that's shaping the future</p>
+            <div class="cta-buttons">
+                <a href="index.html" class="cta-button">Shop Products</a>
+                <a href="contact.html" class="cta-button" style="background: transparent; border: 2px solid white; color: white;">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html">Watch</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2026 Apple Demo Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" role="complementary" aria-label="Shopping cart">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="closeCart()" aria-label="Close shopping cart">×</button>
+        </div>
+        <div class="cart-items" role="region" aria-live="polite" aria-label="Cart items">
+            <p>Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span>$0</span>
+        </div>
+    </aside>
+
+    <style>
+        .story-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            padding: 2rem;
+        }
+
+        .story-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--text-primary);
+        }
+
+        .story-content h3 {
+            font-size: 1.5rem;
+            margin: 2rem 0 1rem 0;
+            color: var(--primary-color);
+        }
+
+        .story-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .stats-container {
+            background: var(--background-light);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            height: fit-content;
+        }
+
+        .stats-container h3 {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: var(--text-primary);
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: white;
+            border-radius: var(--border-radius-small);
+            box-shadow: var(--card-shadow);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .value-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--card-shadow);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--hover-shadow);
+        }
+
+        .value-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .value-card p {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .team-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .team-container h2 {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--text-primary);
+            text-align: center;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .team-member {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--card-shadow);
+            text-align: center;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--hover-shadow);
+        }
+
+        .team-avatar {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--background-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+
+        .team-member h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .team-member p:first-of-type {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .team-member p:last-of-type {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .cta-container {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .cta-container h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .cta-container p {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 768px) {
+            .story-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 1rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .cta-buttons .cta-button {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</body>
+</html>

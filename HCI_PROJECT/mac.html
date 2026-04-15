@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mac - Apple Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="mac.html">Mac</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Mac Collection</h1>
+            <p>Powerful computers for professionals and creators</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <h2>Filter Macs</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Macs</button>
+            <button class="filter-btn" data-filter="laptop">Laptops</button>
+            <button class="filter-btn" data-filter="desktop">Desktops</button>
+            <button class="filter-btn" data-filter="pro">Pro Models</button>
+        </div>
+        <div style="margin-top: 1rem;">
+            <input type="text" class="search-input" placeholder="Search Macs..." style="padding: 10px; border: 2px solid #e0e0e0; border-radius: 20px; width: 300px;">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="card" data-category="laptop pro">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmacfinder.co.uk%2Fwp-content%2Fuploads%2F2022%2F12%2Fimg-MacBook-Pro-Retina-14-Inch-23934.jpg&f=1&nofb=1&ipt=1d53d68abdd6f43d1a853837838d1fc622a983f830eb26e1ea2581a5273df527" alt="MacBook Pro 16">
+            <div class="card-content">
+                <h3>MacBook Pro 16"</h3>
+                <p>The most powerful MacBook Pro with M3 Max chip</p>
+                <div class="price">$2499</div>
+                <button onclick="buy('MacBook Pro 16')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="laptop pro">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmacfinder.co.uk%2Fwp-content%2Fuploads%2F2024%2F01%2Fimg-MacBook-Pro-Retina-16-Inch-85689.jpg&f=1&nofb=1&ipt=890adc2da8cf8d95d4929d260936333d274b259dc430c671fc64eeeaccc33e2f" alt="MacBook Pro 14">
+            <div class="card-content">
+                <h3>MacBook Pro 14"</h3>
+                <p>Pro performance in a compact design with M3 Pro chip</p>
+                <div class="price">$1999</div>
+                <button onclick="buy('MacBook Pro 14')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="laptop">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.pngarts.com%2Ffiles%2F4%2FApple-Macbook-Pro-Transparent-Image.png&f=1&nofb=1&ipt=bf8121b94899142a6d6779680a267607d28184dd69e4a9ac1ca0da51a614b359" alt="MacBook Air 15">
+            <div class="card-content">
+                <h3>MacBook Air 15"</h3>
+                <p>Thin and light with M2 chip and stunning Liquid Retina display</p>
+                <div class="price">$1299</div>
+                <button onclick="buy('MacBook Air 15')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="laptop">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.notebookcheck-ru.com%2Ffileadmin%2FNotebooks%2FApple%2FMacBook_Pro_14_2023_M2_Pro%2FAKA8518.jpg&f=1&nofb=1&ipt=b72e8744e03069ac8268172abbd4dd1d5f1bf1d39f19130137da5b8bca59ead9" alt="MacBook Air 13">
+            <div class="card-content">
+                <h3>MacBook Air 13"</h3>
+                <p>The perfect everyday laptop with M2 chip</p>
+                <div class="price">$999</div>
+                <button onclick="buy('MacBook Air 13')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="desktop pro">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2022%2F03%2FScreen-Shot-2022-03-08-at-12.38.40-PM.jpg&f=1&nofb=1&ipt=8212718e6b1ac2f3a87517eb8fce8a04e02eb94b0801d50be42b4d5fb899c75a" alt="Mac Studio">
+            <div class="card-content">
+                <h3>Mac Studio</h3>
+                <p>Compact powerhouse for professional workflows</p>
+                <div class="price">$1999</div>
+                <button onclick="buy('Mac Studio')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="desktop">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdsassets.apple.com%2Flive%2F7WUAS350%2Fimages%2Ftech-specs%2Fimac_24_inch_2023_hero.png&f=1&nofb=1&ipt=ec25fb19a18fe35b3d30ef53432a38d2197dcd951d3338fad0b28b0e5b312033" alt="iMac 24">
+            <div class="card-content">
+                <h3>iMac 24"</h3>
+                <p>Beautiful all-in-one design with M3 chip</p>
+                <div class="price">$1299</div>
+                <button onclick="buy('iMac 24')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="desktop pro">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.apple.com%2Fnewsroom%2Fimages%2Flive-action%2Fwwdc-2023%2Fstandard%2Fmac-studio-mac-pro%2FApple-WWDC23-Mac-Pro-M2-Ultra-3D-simulations-02-230605_big.jpg.large_2x.jpg&f=1&nofb=1&ipt=0acd7703bb2b8809f6817037b26ef7a41ac6a4ca199314ed657bae13cd08317d" alt="Mac Pro">
+            <div class="card-content">
+                <h3>Mac Pro</h3>
+                <p>The ultimate workstation for extreme performance</p>
+                <div class="price">$6999</div>
+                <button onclick="buy('Mac Pro')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-category="desktop">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmobidevices.com%2Fimages%2F2024%2F10%2FMac-mini.jpg&f=1&nofb=1&ipt=079bd72832cde4c7ce0154431feb0f09125a2c5271f8d4176c8cd1376c8cc6f2" alt="Mac mini">
+            <div class="card-content">
+                <h3>Mac mini</h3>
+                <p>Compact desktop with M2 chip</p>
+                <div class="price">$599</div>
+                <button onclick="buy('Mac mini')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Mac Features</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Apple Silicon</h3>
+                <p>Revolutionary M-series chips for incredible performance and efficiency</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Retina Display</h3>
+                <p>Stunning visuals with True Tone and P3 wide color gamut</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔋</div>
+                <h3>All-Day Battery</h3>
+                <p>Power through your day with optimized battery life</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure & Private</h3>
+                <p>Advanced security features with Apple Silicon security enclave</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="mac.html">Mac</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2026 Apple Demo Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="closeCart()">×</button>
+        </div>
+        <div class="cart-items">
+            <p>Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span>$0</span>
+        </div>
+    </div>
+</body>
+</html>

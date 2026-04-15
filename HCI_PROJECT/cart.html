@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shopping Cart - Review your selected Apple products and proceed to checkout.">
+    <meta name="keywords" content="Apple, shopping cart, checkout, buy, purchase">
+    <meta name="author" content="Apple Store Demo">
+    <meta property="og:title" content="Shopping Cart - Apple Store">
+    <meta property="og:description" content="Review your selected Apple products and proceed to checkout">
+    <meta property="og:type" content="website">
+    <title>Shopping Cart - Apple Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html">Watch</a>
+                <a href="cart.html" aria-current="page">Cart</a>
+                <a href="about.html">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <button class="cart-icon" onclick="toggleCart()" aria-label="Shopping cart">
+                🛒 <span class="cart-count" aria-label="Items in cart">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Shopping Cart</h1>
+            <p>Review your selected items and proceed to checkout</p>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="contact">
+        <div class="cart-container">
+            <div class="cart-items-section">
+                <h2>Your Items</h2>
+                <div id="cart-items-list" class="cart-items-list">
+                    <!-- Cart items will be dynamically inserted here -->
+                    <div class="empty-cart-message">
+                        <p>Your cart is empty</p>
+                        <a href="index.html" class="cta-button">Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="checkout-section">
+                <h2>Order Summary</h2>
+                <div class="order-summary">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="cart-subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping:</span>
+                        <span id="cart-shipping">Free</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax:</span>
+                        <span id="cart-tax">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span id="cart-total-display">$0.00</span>
+                    </div>
+                </div>
+
+                <div class="promo-code">
+                    <input type="text" id="promo-code" placeholder="Enter promo code" style="padding: 10px; border: 2px solid #e0e0e0; border-radius: 10px; width: 100%; margin-bottom: 10px;">
+                    <button onclick="applyPromoCode()" class="filter-btn" style="width: 100%;">Apply Code</button>
+                </div>
+
+                <button onclick="proceedToCheckout()" class="submit-btn" style="width: 100%; margin-top: 20px;">
+                    Proceed to Checkout
+                </button>
+
+                <div class="security-info">
+                    <div class="security-item">
+                        <span class="security-icon">🔒</span>
+                        <span>Secure Checkout</span>
+                    </div>
+                    <div class="security-item">
+                        <span class="security-icon">🛡️</span>
+                        <span>SSL Protected</span>
+                    </div>
+                    <div class="security-item">
+                        <span class="security-icon">💳</span>
+                        <span>Multiple Payment Options</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended Products -->
+    <section class="features" aria-labelledby="recommended-heading">
+        <h2 id="recommended-heading">You Might Also Like</h2>
+        <div class="feature-grid">
+            <article class="card">
+                <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.apple.com%2Fnewsroom%2Fimages%2F2023%2F09%2Fapple-unveils-iphone-15-pro-and-iphone-15-pro-max%2Farticle%2FApple-iPhone-15-Pro-lineup-color-lineup-geo-230912_big.jpg.large_2x.jpg&f=1&nofb=1&ipt=d7ff31be2747e788626fd910eb863b0fda31cc6c06d8714686d8e4b36ec9dce8" alt="iPhone 15 Pro" loading="lazy" width="400" height="200">
+                <div class="card-content">
+                    <h3>iPhone 15 Pro</h3>
+                    <p>The ultimate iPhone with titanium design</p>
+                    <div class="price">$999</div>
+                    <button onclick="buy('iPhone 15 Pro')">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.apple.com%2Fnewsroom%2Fimages%2F2022%2F09%2Fapple-unveils-apple-watch-ultra%2Farticle%2FApple-Watch-Ultra-hero-220907_big.jpg.large_2x.jpg&f=1&nofb=1&ipt=3a4b5c6d7e8f9012fedcba3456789012fedcba3456789012fedcba3456789012fedcba" alt="Apple Watch Ultra" loading="lazy" width="400" height="200">
+                <div class="card-content">
+                    <h3>Apple Watch Ultra</h3>
+                    <p>The most rugged and capable Apple Watch</p>
+                    <div class="price">$799</div>
+                    <button onclick="buy('Apple Watch Ultra')">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.apple.com%2Fnewsroom%2Fimages%2F2022%2F03%2Fapple-introduces-new-ipad-air-with-m1-chip%2Farticle%2FApple-iPad-Air-M1-hero-220308_big.jpg.large_2x.jpg&f=1&nofb=1&ipt=9b8c7d6e5f43210fedcba9876543210fedcba9876543210fedcba9876543210fedcba" alt="iPad Air" loading="lazy" width="400" height="200">
+                <div class="card-content">
+                    <h3>iPad Air</h3>
+                    <p>Powerful and colorful with M1 chip</p>
+                    <div class="price">$599</div>
+                    <button onclick="buy('iPad Air')">Add to Cart</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html">Watch</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2026 Apple Demo Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        .cart-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            padding: 2rem;
+        }
+
+        .cart-items-section h2,
+        .checkout-section h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--text-primary);
+        }
+
+        .cart-items-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .cart-item-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .cart-item-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--hover-shadow);
+        }
+
+        .cart-item-image {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: var(--border-radius-small);
+        }
+
+        .cart-item-details {
+            flex: 1;
+        }
+
+        .cart-item-details h3 {
+            margin: 0 0 0.5rem 0;
+            color: var(--text-primary);
+        }
+
+        .cart-item-details p {
+            margin: 0 0 0.5rem 0;
+            color: var(--text-secondary);
+        }
+
+        .cart-item-quantity {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .quantity-btn {
+            width: 30px;
+            height: 30px;
+            border: 1px solid #e0e0e0;
+            background: white;
+            border-radius: 5px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .quantity-btn:hover {
+            background: var(--background-light);
+        }
+
+        .quantity-display {
+            min-width: 40px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .cart-item-price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .cart-item-remove {
+            background: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: var(--border-radius-small);
+            cursor: pointer;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .cart-item-remove:hover {
+            background: #ff6b7a;
+        }
+
+        .empty-cart-message {
+            text-align: center;
+            padding: 3rem;
+            background: var(--background-light);
+            border-radius: var(--border-radius);
+        }
+
+        .empty-cart-message p {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+
+        .order-summary {
+            background: var(--background-light);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            margin-bottom: 2rem;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .summary-row:last-child {
+            border-bottom: none;
+        }
+
+        .summary-row.total {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            padding-top: 1rem;
+            border-top: 2px solid var(--primary-color);
+        }
+
+        .promo-code {
+            margin-bottom: 2rem;
+        }
+
+        .security-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .security-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .security-icon {
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .cart-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 1rem;
+            }
+
+            .cart-item-card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .cart-item-image {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
+
+    <script>
+        // Cart page specific functions
+        function updateCartPage() {
+            const cartItemsList = document.getElementById('cart-items-list');
+            const subtotalElement = document.getElementById('cart-subtotal');
+            const taxElement = document.getElementById('cart-tax');
+            const totalElement = document.getElementById('cart-total-display');
+            const shippingElement = document.getElementById('cart-shipping');
+
+            if (cart.length === 0) {
+                cartItemsList.innerHTML = `
+                    <div class="empty-cart-message">
+                        <p>Your cart is empty</p>
+                        <a href="index.html" class="cta-button">Continue Shopping</a>
+                    </div>
+                `;
+                subtotalElement.textContent = '$0.00';
+                taxElement.textContent = '$0.00';
+                totalElement.textContent = '$0.00';
+                shippingElement.textContent = 'Free';
+                return;
+            }
+
+            let html = '';
+            let subtotal = 0;
+
+            cart.forEach((item, index) => {
+                const itemTotal = item.price * item.quantity;
+                subtotal += itemTotal;
+
+                html += `
+                    <div class="cart-item-card">
+                        <img src="${item.image}" alt="${item.name}" class="cart-item-image">
+                        <div class="cart-item-details">
+                            <h3>${item.name}</h3>
+                            <p>Price: $${item.price}</p>
+                            <div class="cart-item-quantity">
+                                <button class="quantity-btn" onclick="updateQuantity(${index}, -1)">-</button>
+                                <span class="quantity-display">${item.quantity}</span>
+                                <button class="quantity-btn" onclick="updateQuantity(${index}, 1)">+</button>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="cart-item-price">$${itemTotal.toFixed(2)}</div>
+                            <button class="cart-item-remove" onclick="removeFromCart(${index})">Remove</button>
+                        </div>
+                    </div>
+                `;
+            });
+
+            cartItemsList.innerHTML = html;
+
+            const tax = subtotal * 0.08; // 8% tax
+            const shipping = subtotal > 0 ? (subtotal >= 100 ? 0 : 10) : 0;
+            const total = subtotal + tax + shipping;
+
+            subtotalElement.textContent = `$${subtotal.toFixed(2)}`;
+            taxElement.textContent = `$${tax.toFixed(2)}`;
+            totalElement.textContent = `$${total.toFixed(2)}`;
+            shippingElement.textContent = shipping === 0 ? 'Free' : `$${shipping.toFixed(2)}`;
+        }
+
+        function applyPromoCode() {
+            const promoInput = document.getElementById('promo-code');
+            const code = promoInput.value.trim().toLowerCase();
+            
+            if (!code) {
+                showNotification('Please enter a promo code', 'error');
+                return;
+            }
+
+            // Simple promo codes for demo
+            const promoCodes = {
+                'save10': 0.10,
+                'save20': 0.20,
+                'student': 0.15,
+                'welcome': 0.05
+            };
+
+            if (promoCodes[code]) {
+                showNotification(`Promo code applied! You saved ${promoCodes[code] * 100}%`, 'success');
+                // In a real app, you would apply the discount here
+                promoInput.value = '';
+            } else {
+                showNotification('Invalid promo code', 'error');
+            }
+        }
+
+        function proceedToCheckout() {
+            if (cart.length === 0) {
+                showNotification('Your cart is empty', 'error');
+                return;
+            }
+
+            // Show loading state
+            const button = event.target;
+            button.classList.add('loading');
+            button.disabled = true;
+            button.textContent = 'Processing...';
+
+            // Simulate checkout process
+            setTimeout(() => {
+                showNotification('Redirecting to secure checkout...', 'success');
+                // In a real app, you would redirect to a payment processor
+                setTimeout(() => {
+                    showNotification('Checkout demo completed! Thank you for your order.', 'success');
+                    cart = [];
+                    saveCart();
+                    updateCartCount();
+                    updateCartPage();
+                    button.classList.remove('loading');
+                    button.disabled = false;
+                    button.textContent = 'Proceed to Checkout';
+                }, 2000);
+            }, 1500);
+        }
+
+        // Update cart page when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            // Call the main initialization first
+            if (typeof initCart === 'function') {
+                initCart();
+            }
+            
+            // Then update the cart page
+            updateCartPage();
+        });
+
+        // Override the updateCartDisplay function to also update cart page
+        const originalUpdateCartDisplay = updateCartDisplay;
+        updateCartDisplay = function() {
+            originalUpdateCartDisplay();
+            if (document.getElementById('cart-items-list')) {
+                updateCartPage();
+            }
+        };
+    </script>
+</body>
+</html>

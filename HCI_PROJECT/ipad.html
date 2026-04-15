@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apple iPad Collection - Discover the latest iPad Pro, iPad Air, and iPad with advanced features and stunning design.">
+    <meta name="keywords" content="Apple, iPad, iPad Pro, iPad Air, tablet, iOS, Apple Pencil">
+    <meta name="author" content="Apple Store Demo">
+    <meta property="og:title" content="iPad Collection - Apple Store">
+    <meta property="og:description" content="Discover the latest iPad models with advanced features and stunning design">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://example.com/ipad-og-image.jpg">
+    <title>iPad - Apple Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html" aria-current="page">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html">Watch</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <button class="cart-icon" onclick="toggleCart()" aria-label="Shopping cart">
+                🛒 <span class="cart-count" aria-label="Items in cart">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <h1>iPad Collection</h1>
+            <p>Powerful, versatile, and designed for what you love to do</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <h2>Filter iPads</h2>
+        <div class="filter-controls">
+            <div class="filter-group">
+                <h3>Category</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All iPads</button>
+                    <button class="filter-btn" data-filter="pro">iPad Pro</button>
+                    <button class="filter-btn" data-filter="air">iPad Air</button>
+                    <button class="filter-btn" data-filter="standard">iPad</button>
+                    <button class="filter-btn" data-filter="mini">iPad mini</button>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Price Range</h3>
+                <div class="price-filter">
+                    <input type="range" id="minPrice" min="0" max="1200" value="0" class="price-slider">
+                    <input type="range" id="maxPrice" min="0" max="1200" value="1200" class="price-slider">
+                    <div class="price-display">
+                        <span>$<span id="minPriceValue">0</span></span>
+                        <span>-</span>
+                        <span>$<span id="maxPriceValue">1200</span></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Storage</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" value="64" class="storage-filter"> 64GB</label>
+                    <label><input type="checkbox" value="128" class="storage-filter"> 128GB</label>
+                    <label><input type="checkbox" value="256" class="storage-filter"> 256GB</label>
+                    <label><input type="checkbox" value="512" class="storage-filter"> 512GB</label>
+                    <label><input type="checkbox" value="1tb" class="storage-filter"> 1TB</label>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Screen Size</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" value="8.3" class="screen-filter"> 8.3"</label>
+                    <label><input type="checkbox" value="10.9" class="screen-filter"> 10.9"</label>
+                    <label><input type="checkbox" value="11" class="screen-filter"> 11"</label>
+                    <label><input type="checkbox" value="12.9" class="screen-filter"> 12.9"</label>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Search</h3>
+                <input type="text" class="search-input" placeholder="Search iPads..." id="searchInput">
+            </div>
+            
+            <div class="filter-actions">
+                <button class="btn-secondary" onclick="clearFilters()">Clear Filters</button>
+                <button class="btn-primary" onclick="applyFilters()">Apply Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <article class="card" data-category="pro" data-price="1099" data-storage="128,256,512,1tb" data-screen="12.9">
+            <div class="product-image-container">
+                <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fm-cdn.phonearena.com%2Fimages%2Fphones%2F83700-940%2FApple-iPad-Pro-12.9-inch-2022.jpg&f=1&nofb=1&ipt=5bc9ffc83303e9c094434a7f01c70da380e3ca579ce9b91fcd1b6bb9981c9bed">
+                <div class="image-overlay">
+                    <button class="zoom-btn" onclick="openImageZoom('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.apple.com%2Fnewsroom%2Fimages%2F2022%2F10%2Fapple-unveils-new-ipad-pro-with-m2%2Farticle%2FApple-iPad-Pro-M2-hero-221018_big.jpg.large_2x.jpg&f=1&nofb=1&ipt=8a7b2c3d4e5f6789abcdef0123456789abcdef0123456789abcdef0123456789abcdef', 'iPad Pro 12.9')" aria-label="Zoom image">🔍</button>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3>iPad Pro 12.9"</h3>
+                <p>The ultimate iPad experience with M2 chip and stunning Liquid Retina XDR display</p>
+                <div class="price">$1099</div>
+                <div class="card-actions">
+                    <button onclick="buy('iPad Pro 12.9')" class="btn-primary">Add to Cart</button>
+                    <button onclick="addToCompare('iPad Pro 12.9', 1099, 'pro', '12.9', '128,256,512,1tb')" class="btn-compare">Compare</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card" data-category="pro" data-price="799" data-storage="128,256,512" data-screen="11">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.apple.com%2Fnewsroom%2Fimages%2F2024%2F05%2Fapple-introduces-m4-chip%2Farticle%2FApple-M4-chip-iPad-Pro-silver-and-space-black-240507_inline.jpg.large_2x.jpg&f=1&nofb=1&ipt=6f9d4491b0c7e4d6aa543f0dff55927b8b5c56c4e28e9d8614236fce1c75c92d">
+            <div class="card-content">
+                <h3>iPad Pro 11"</h3>
+                <p>Pro performance in a compact design with M2 chip</p>
+                <div class="price">$799</div>
+                <div class="card-actions">
+                    <button onclick="buy('iPad Pro 11')" class="btn-primary">Add to Cart</button>
+                    <button onclick="addToCompare('iPad Pro 11', 799, 'pro', '11', '128,256,512')" class="btn-compare">Compare</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card" data-category="air" data-price="599" data-storage="64,256" data-screen="10.9">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FBeuDZrSe9aYx7tPpjACvWb.jpg&f=1&nofb=1&ipt=739a45ca0567c1edbe870038b7bb6c9aafd79cd5be15ff081983030ee2332245">
+            <div class="card-content">
+                <h3>iPad Air</h3>
+                <p>Powerful and colorful with M1 chip and 10.9-inch display</p>
+                <div class="price">$599</div>
+                <div class="card-actions">
+                    <button onclick="buy('iPad Air')" class="btn-primary">Add to Cart</button>
+                    <button onclick="addToCompare('iPad Air', 599, 'air', '10.9', '64,256')" class="btn-compare">Compare</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card" data-category="standard" data-price="449" data-storage="64,256" data-screen="10.9">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.MxPuCNpEJZCTWMsAuII3tQHaDt%3Fpid%3DApi&f=1&ipt=a6e6c07b71e01156203196677f692eea4ce10e9ffad1c1acefca667d071486ff&ipo=images">
+            <div class="card-content">
+                <h3>iPad 10th Gen</h3>
+                <p>The most popular iPad with A14 Bionic chip and 10.9-inch display</p>
+                <div class="price">$449</div>
+                <div class="card-actions">
+                    <button onclick="buy('iPad 10th Gen')" class="btn-primary">Add to Cart</button>
+                    <button onclick="addToCompare('iPad 10th Gen', 449, 'standard', '10.9', '64,256')" class="btn-compare">Compare</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card" data-category="mini" data-price="499" data-storage="64,256" data-screen="8.3">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.y-4R2QgJsyuErlVxpKad0AHaE8%3Fpid%3DApi&f=1&ipt=4fd28d5fca1f8deae11a91b6f98fa20b9d18024b0c8b3e29fa7493b93245038e&ipo=images">
+            <div class="card-content">
+                <h3>iPad mini</h3>
+                <p>Compact powerhouse with A15 Bionic chip and 8.3-inch display</p>
+                <div class="price">$499</div>
+                <div class="card-actions">
+                    <button onclick="buy('iPad mini')" class="btn-primary">Add to Cart</button>
+                    <button onclick="addToCompare('iPad mini', 499, 'mini', '8.3', '64,256')" class="btn-compare">Compare</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card" data-category="air" data-price="599" data-storage="64,256" data-screen="10.9">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.rmzy8PbYqFAFlg9H3OIcSwHaGW%3Fpid%3DApi&f=1&ipt=5bbef350cf8006587674d7028de760bbd8ca9e429574b4deb9a98a1cd3f7662c&ipo=images">
+            <div class="card-content">
+                <h3>iPad Air 5th Gen</h3>
+                <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">Best Value</h4>
+                <p>Stunning colors and M1 chip performance</p>
+                <div class="price">$599</div>
+                <div class="card-actions">
+                    <button onclick="buy('iPad Air 5th Gen')" class="btn-primary">Add to Cart</button>
+                    <button onclick="addToCompare('iPad Air 5th Gen', 599, 'air', '10.9', '64,256')" class="btn-compare">Compare</button>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" aria-labelledby="ipad-features-heading">
+        <h2 id="ipad-features-heading">iPad Features</h2>
+        <div class="feature-grid">
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Display icon representing screen">📱</div>
+                <h3>Liquid Retina Display</h3>
+                <p>Stunning edge-to-edge display with True Tone and P3 wide color</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Chip icon representing processor">⚡</div>
+                <h3>Powerful Chips</h3>
+                <p>M2, M1, or A15 Bionic chips for incredible performance</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Pencil icon representing Apple Pencil">✏️</div>
+                <h3>Apple Pencil Support</h3>
+                <p>Perfect for drawing, note-taking, and creative work</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Camera icon representing photography">📷</div>
+                <h3>Advanced Cameras</h3>
+                <p>12MP Wide camera with Center Stage and Smart HDR</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html">Watch</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2026 Apple Demo Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" role="complementary" aria-label="Shopping cart">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="closeCart()" aria-label="Close shopping cart">×</button>
+        </div>
+        <div class="cart-items" role="region" aria-live="polite" aria-label="Cart items">
+            <p>Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span>$0</span>
+        </div>
+    </aside>
+
+    <!-- Comparison Modal -->
+    <div class="comparison-modal" id="comparisonModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Product Comparison</h2>
+                <button class="close-modal" onclick="closeComparison()" aria-label="Close comparison">×</button>
+            </div>
+            <div class="comparison-body">
+                <div id="comparisonContent">
+                    <p class="empty-comparison">Select products to compare</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" onclick="clearComparison()">Clear All</button>
+                <button class="btn-primary" onclick="compareProducts()" id="compareBtn" disabled>Compare Selected</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Comparison Bar -->
+    <div class="comparison-bar" id="comparisonBar">
+        <div class="comparison-items" id="comparisonItems">
+            <span class="comparison-text">Compare products</span>
+        </div>
+        <button class="compare-bar-btn" onclick="openComparison()" id="compareBarBtn" disabled>Compare</button>
+    </div>
+
+    <!-- Image Zoom Modal -->
+    <div class="zoom-modal" id="zoomModal">
+        <div class="zoom-content">
+            <div class="zoom-header">
+                <h3 id="zoomTitle">Product Image</h3>
+                <button class="close-zoom" onclick="closeImageZoom()" aria-label="Close zoom">×</button>
+            </div>
+            <div class="zoom-body">
+                <img id="zoomImage" src="" alt="Zoomed product image">
+                <div class="zoom-controls">
+                    <button class="zoom-control-btn" onclick="zoomIn()">➕</button>
+                    <button class="zoom-control-btn" onclick="zoomOut()">➖</button>
+                    <button class="zoom-control-btn" onclick="resetZoom()">🔄</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

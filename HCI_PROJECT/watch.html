@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apple Watch Collection - Discover the latest Apple Watch Series 9, Ultra, and SE with advanced health features and stunning design.">
+    <meta name="keywords" content="Apple, Apple Watch, Watch Series 9, Watch Ultra, Watch SE, smartwatch, fitness, health">
+    <meta name="author" content="Apple Store Demo">
+    <meta property="og:title" content="Apple Watch Collection - Apple Store">
+    <meta property="og:description" content="Discover the latest Apple Watch models with advanced health features and stunning design">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://example.com/watch-og-image.jpg">
+    <title>Apple Watch - Apple Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html" aria-current="page">Watch</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <button class="cart-icon" onclick="toggleCart()" aria-label="Shopping cart">
+                🛒 <span class="cart-count" aria-label="Items in cart">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Apple Watch Collection</h1>
+            <p>The future of health is on your wrist</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <h2>Filter Apple Watches</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Watches</button>
+            <button class="filter-btn" data-filter="ultra">Ultra</button>
+            <button class="filter-btn" data-filter="series">Series 9</button>
+            <button class="filter-btn" data-filter="se">SE</button>
+        </div>
+        <div style="margin-top: 1rem;">
+            <input type="text" class="search-input" placeholder="Search Apple Watches..." style="padding: 10px; border: 2px solid #e0e0e0; border-radius: 20px; width: 300px;">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <article class="card" data-category="ultra">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.WOggaahCKkDj7K07fTMjygHaEv%3Fpid%3DApi&f=1&ipt=9b747ee8e043ea4cdcd0dd0e763f23a146b8210b89f2d3092b2b2a1ed12c5802&ipo=images">
+            <div class="card-content">
+                <h3>Apple Watch Ultra</h3>
+                <p>The most rugged and capable Apple Watch with titanium case and advanced diving features</p>
+                <div class="price">$799</div>
+                <button onclick="buy('Apple Watch Ultra')">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="card" data-category="ultra">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.m4vJZ8EH51CYXn65ETK__QHaEK%3Fpid%3DApi&f=1&ipt=07e70af2994bd7bda9ff443c51e7680c2d9fcb47b5ee2e62f6a73ee93f47775a&ipo=images">
+            <div class="card-content">
+                <h3>Apple Watch Ultra 2</h3>
+                <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">New</h4>
+                <p>Next-generation Ultra with brighter display and improved battery life</p>
+                <div class="price">$799</div>
+                <button onclick="buy('Apple Watch Ultra 2')">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="card" data-category="series">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.QnehJR3UncF8ohMTKkAmRgHaEK%3Fpid%3DApi&f=1&ipt=3b9da140d251d42c6a139e40329e1f1bb3f78afa714a0adad16c12feb3a11c2c&ipo=images">
+            <div class="card-content">
+                <h3>Apple Watch Series 9</h3>
+                <p>Advanced health features with S9 SiP and Double Tap gesture</p>
+                <div class="price">$399</div>
+                <button onclick="buy('Apple Watch Series 9')">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="card" data-category="series">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OXa_h1Q1o7XD84geloAoWwHaEK%3Fpid%3DApi&f=1&ipt=3ec9b734ec7bb9822e8b8fd6d85b29b8f655866c2caf9fe03c063450f961a6c4&ipo=images">
+            <div class="card-content">
+                <h3>Apple Watch Series 9 45mm</h3>
+                <p>Same advanced features with larger 45mm display</p>
+                <div class="price">$429</div>
+                <button onclick="buy('Apple Watch Series 9 45mm')">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="card" data-category="se">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.AvKpOGhVYz101vkmHyY3ygHaEv%3Fpid%3DApi&f=1&ipt=2ac5037d8445dcff29273e6a30e8fba4a09c6652a7fe9913dbdad75ea0b7b8c7&ipo=images">
+            <div class="card-content">
+                <h3>Apple Watch SE</h3>
+                <p>Essential features at an affordable price with modern design</p>
+                <div class="price">$249</div>
+                <button onclick="buy('Apple Watch SE')">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="card" data-category="se">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.NJatdVFnSvxfN54AX3WzUQHaE8%3Fpid%3DApi&f=1&ipt=841c25bc9504a0eef899146d647aacf805f83f8e18a6a5d81f7ce8fd0b20631b&ipo=images">
+            <div class="card-content">
+                <h3>Apple Watch SE 44mm</h3>
+                <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">Best Value</h4>
+                <p>Same great features with larger 44mm display</p>
+                <div class="price">$279</div>
+                <button onclick="buy('Apple Watch SE 44mm')">Add to Cart</button>
+            </div>
+        </article>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" aria-labelledby="watch-features-heading">
+        <h2 id="watch-features-heading">Apple Watch Features</h2>
+        <div class="feature-grid">
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Heart icon representing health monitoring">❤️</div>
+                <h3>Advanced Health</h3>
+                <p>Heart rate monitoring, ECG, Blood Oxygen, and temperature sensing</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Activity icon representing fitness tracking">🏃</div>
+                <h3>Fitness Tracking</h3>
+                <p>Activity rings, workout tracking, and advanced fitness metrics</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Safety icon representing safety features">🛡️</div>
+                <h3>Safety Features</h3>
+                <p>Fall detection, Crash Detection, and Emergency SOS</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Apps icon representing apps">📱</div>
+                <h3>Apps & Connectivity</h3>
+                <p>Thousands of apps and seamless connectivity with iPhone</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html">Watch</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2026 Apple Demo Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" role="complementary" aria-label="Shopping cart">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="closeCart()" aria-label="Close shopping cart">×</button>
+        </div>
+        <div class="cart-items" role="region" aria-live="polite" aria-label="Cart items">
+            <p>Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span>$0</span>
+        </div>
+    </aside>
+</body>
+</html>

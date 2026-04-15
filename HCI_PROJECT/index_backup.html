@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Store - Premium Products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="mac.html">Mac</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Apple</h1>
+            <p>Think Different</p>
+            <a href="#products" class="cta-button">Explore Products</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Why Choose Apple?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Lightning Fast</h3>
+                <p>Experience blazing performance with our latest M-series chips</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure & Private</h3>
+                <p>Your data is protected with industry-leading security features</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Beautiful Design</h3>
+                <p>Sleek, modern designs that look as good as they perform</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌍</div>
+                <h3>Eco Friendly</h3>
+                <p>Committed to sustainability and reducing our carbon footprint</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=1" alt="iPhone">
+            <div class="card-content">
+                <h3>iPhone</h3>
+                <p>Discover the new iPhone with advanced features and stunning design</p>
+                <a href="iphone.html">
+                    <button>Explore iPhone</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=2" alt="Mac">
+            <div class="card-content">
+                <h3>Mac</h3>
+                <p>Powerful Mac computers for professionals and creators</p>
+                <a href="mac.html">
+                    <button>Explore Mac</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=9" alt="iPad">
+            <div class="card-content">
+                <h3>iPad</h3>
+                <p>Versatile tablets for work, play, and everything in between</p>
+                <button onclick="showNotification('iPad coming soon!')">Explore iPad</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=10" alt="Watch">
+            <div class="card-content">
+                <h3>Apple Watch</h3>
+                <p>Your health and fitness companion on your wrist</p>
+                <button onclick="showNotification('Apple Watch coming soon!')">Explore Watch</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="features">
+        <h2>By the Numbers</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>1B+ Active Devices</h3>
+                <p>Join millions of satisfied customers worldwide</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⭐</div>
+                <h3>4.8/5 Rating</h3>
+                <p>Customer satisfaction is our top priority</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏆</div>
+                <h3>50+ Awards</h3>
+                <p>Recognized for innovation and design excellence</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="mac.html">Mac</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2026 Apple Demo Website. All rights reserved.</p>
+            <p>Designed with ❤️ for demonstration purposes</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="closeCart()">×</button>
+        </div>
+        <div class="cart-items">
+            <p>Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span>$0</span>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apple Store - Premium Products. Discover the latest iPhone, Mac, iPad and Apple Watch with advanced features and stunning design.">
+    <meta name="keywords" content="Apple, iPhone, Mac, iPad, Apple Watch, premium products, technology">
+    <meta name="author" content="Apple Store Demo">
+    <meta property="og:title" content="Apple Store - Premium Products">
+    <meta property="og:description" content="Discover the latest Apple products with advanced features and stunning design">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://example.com/og-image.jpg">
+    <title>Apple Store - Premium Products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html">Watch</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <button class="cart-icon" onclick="toggleCart()" aria-label="Shopping cart">
+                🛒 <span class="cart-count" aria-label="Items in cart">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Apple</h1>
+            <p>Think Different</p>
+            <a href="#products" class="cta-button" role="button">Explore Products</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" aria-labelledby="features-heading">
+        <h2 id="features-heading">Why Choose Apple?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Rocket icon representing speed">🚀</div>
+                <h3>Lightning Fast</h3>
+                <p>Experience blazing performance with our latest M-series chips</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Lock icon representing security">🔒</div>
+                <h3>Secure & Private</h3>
+                <p>Your data is protected with industry-leading security features</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Art palette icon representing design">🎨</div>
+                <h3>Beautiful Design</h3>
+                <p>Sleek, modern designs that look as good as they perform</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Earth icon representing environment">🌍</div>
+                <h3>Eco Friendly</h3>
+                <p>Committed to sustainability and reducing our carbon footprint</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products" aria-labelledby="products-heading">
+        <h2 id="products-heading" class="sr-only">Featured Products</h2>
+        <article class="card">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.macrumors.com%2Ft%2FdZDFi-m1wc1UczKh0QIRVvawogw%3D%2F2500x0%2Ffilters%3Ano_upscale()%2Farticle-new%2F2025%2F03%2FApple-iPhone-16-family-lineup.jpg&f=1&nofb=1&ipt=2fbdc73e8ed392c4b6c40084619c7af3d0afabca745951a9d287dcd95b524034" alt="iPhone 15 Pro - Latest Apple smartphone with advanced features" loading="lazy" width="400" height="200">
+            <div class="card-content">
+                <h3>iPhone</h3>
+                <p>Discover the new iPhone with advanced features and stunning design</p>
+                <a href="iphone.html">
+                    <button>Explore iPhone</button>
+                </a>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.macrumors.com%2Ft%2FENUxq3xBCYWdt2w4W6_Q6h3z-wQ%3D%2F2500x%2Farticle-new%2F2023%2F01%2FApple-MacBook-Pro-M2-Feature-Blue-Green.jpg&f=1&nofb=1&ipt=d122c771d84c24548bf58662355e04bfc530b37d615c4892730b634341889aea" alt="MacBook Pro - Powerful laptop for professionals" loading="lazy" width="400" height="200">
+            <div class="card-content">
+                <h3>Mac</h3>
+                <p>Powerful Mac computers for professionals and creators</p>
+                <a href="mac.html">
+                    <button>Explore Mac</button>
+                </a>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.apple.com%2Fnewsroom%2Fimages%2Fproduct%2Fipad%2Fstandard%2FApple-iPad-family-lineup-220308_big.jpg.large_2x.jpg&f=1&nofb=1&ipt=128256b6aeb7b80fa50881c52bd42b38bd6739d7cd73a38ebab0f7313a92793f" alt="iPad - Versatile tablet for work and play" loading="lazy" width="400" height="200">
+            <div class="card-content">
+                <h3>iPad</h3>
+                <p>Versatile tablets for work, play, and everything in between</p>
+                <a href="ipad.html" class="btn" aria-label="Explore iPad products">Explore iPad</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.apple.com%2Fnewsroom%2Fimages%2F2024%2F09%2Fintroducing-apple-watch-series-10%2Farticle%2FApple-Watch-Series-10-lineup-240909_big.jpg.large_2x.jpg&f=1&nofb=1&ipt=4d5408d3cdc6b7065e53ab008c2def68461618862f4b5b8356ec3eaf73056a0f" alt="Apple Watch - Health and fitness companion" loading="lazy" width="400" height="200">
+            <div class="card-content">
+                <h3>Apple Watch</h3>
+                <p>Your health and fitness companion on your wrist</p>
+                <a href="watch.html" class="btn" aria-label="Explore Apple Watch products">Explore Watch</a>
+            </div>
+        </article>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="features" aria-labelledby="stats-heading">
+        <h2 id="stats-heading">By the Numbers</h2>
+        <div class="feature-grid">
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Phone icon representing active devices">📱</div>
+                <h3>1B+ Active Devices</h3>
+                <p>Join millions of satisfied customers worldwide</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Star icon representing rating">⭐</div>
+                <h3>4.8/5 Rating</h3>
+                <p>Customer satisfaction is our top priority</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" role="img" aria-label="Trophy icon representing awards">🏆</div>
+                <h3>50+ Awards</h3>
+                <p>Recognized for innovation and design excellence</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="iphone.html">iPhone</a>
+                <a href="ipad.html">iPad</a>
+                <a href="mac.html">Mac</a>
+                <a href="watch.html">Watch</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html">About</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2026 Apple Demo Website. All rights reserved.</p>
+            <p>Designed with ❤️ for demonstration purposes</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" role="complementary" aria-label="Shopping cart">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="closeCart()" aria-label="Close shopping cart">×</button>
+        </div>
+        <div class="cart-items" role="region" aria-live="polite" aria-label="Cart items">
+            <p>Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span>$0</span>
+        </div>
+    </aside>
+</body>
+</html>
